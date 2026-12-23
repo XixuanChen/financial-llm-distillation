@@ -1,0 +1,2302 @@
+{
+  "choice": {
+    "epochs": 1,
+    "repair": 0
+  },
+  "context": {
+    "dtype": "bfloat16",
+    "epochs": 3,
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "inference": {
+      "hybrid": {
+        "assigned": 60,
+        "latency_ms": 521.7402666651955,
+        "peak_mb": 2993.7548828125,
+        "seconds": 31.304415999911726,
+        "throughput": 1.9166624926070874,
+        "tokens": 720
+      },
+      "original": {
+        "assigned": 60,
+        "latency_ms": 1098.2198400054283,
+        "peak_mb": 2985.4423828125,
+        "seconds": 65.8931904003257,
+        "throughput": 0.910564500451073,
+        "tokens": 1187
+      },
+      "pure": {
+        "assigned": 60,
+        "latency_ms": 512.784218339948,
+        "peak_mb": 2993.7548828125,
+        "seconds": 30.76705310039688,
+        "throughput": 1.9501380195305749,
+        "tokens": 745
+      },
+      "teacher": {
+        "assigned": 60,
+        "latency_ms": 1476.2773133348674,
+        "peak_mb": 5962.908203125,
+        "seconds": 88.57663880009204,
+        "throughput": 0.6773795078792,
+        "tokens": 906
+      }
+    },
+    "label_seconds": 166.67096270027105,
+    "max_new_tokens": 40,
+    "nf4": true,
+    "profile": "pilot",
+    "repair": 0,
+    "seed": 42,
+    "solver_ms": 0.021060333237983286,
+    "stages": {
+      "baseline": 13.954000000027008,
+      "data": 0.10899999993853271,
+      "hybrid": 212.875,
+      "hybrid_test": 42.18799999996554,
+      "original_test": 77.42200000002049,
+      "pure": 127.0,
+      "pure_test": 47.67200000002049,
+      "reload_hybrid": 12.313000000081956,
+      "reload_pure": 14.344000000040978,
+      "scoring": 0.0940000000409782,
+      "teacher": 276.75
+    },
+    "student": "Qwen/Qwen2.5-1.5B-Instruct",
+    "student_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "teacher": "Qwen/Qwen3-8B",
+    "teacher_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "total_seconds": 824.721000000136,
+    "training": {
+      "hybrid": {
+        "adapter_sha256": "416ec87faae8aa29f22a04d53cd5b5b80568c7fe4549c8c35fe6e7f17a124192",
+        "base_sha256": "ba08b63e09a961d783a0976b3aa61415adf101c80436cc1cb60fc0dc3878b839",
+        "eligible_sha": "15ff9a294937a138ec82d7e278bae360e49f2298c0d5fd8816d6d688650d5618",
+        "epochs": 3,
+        "initial_sha256": "32ad89f4ddbb1997ba39ca463c7ef6059563b01d2b70d860611da69d1a96dcc3",
+        "passes": 720,
+        "peak_mb": 3845.26953125,
+        "questions": 120,
+        "seconds": 198.69339570007287,
+        "steps": 24,
+        "supervised_tokens": 9006,
+        "train_loss": [
+          1.013324698805809,
+          0.812401648486654,
+          0.7637328883012136
+        ],
+        "validation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "validation_coverage": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "pure": {
+        "adapter_sha256": "08d398b7a3f8e58c983f7e01811e6b648a0befd2cf7b3ab0741edb14649893d1",
+        "base_sha256": "ba08b63e09a961d783a0976b3aa61415adf101c80436cc1cb60fc0dc3878b839",
+        "eligible_sha": "15ff9a294937a138ec82d7e278bae360e49f2298c0d5fd8816d6d688650d5618",
+        "epochs": 3,
+        "initial_sha256": "32ad89f4ddbb1997ba39ca463c7ef6059563b01d2b70d860611da69d1a96dcc3",
+        "passes": 360,
+        "peak_mb": 3845.26953125,
+        "questions": 120,
+        "seconds": 113.52945769997314,
+        "steps": 24,
+        "supervised_tokens": 4524,
+        "train_loss": [
+          0.9020513189335664,
+          0.5383246238653858,
+          0.4258746656278769
+        ],
+        "validation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "validation_coverage": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "wall_seconds": 825.2287061214447
+  },
+  "coverage": {
+    "bs": {
+      "assigned": 40,
+      "coverage": 1.0,
+      "eligible": 40,
+      "excluded": 0,
+      "retries": 0
+    },
+    "crr": {
+      "assigned": 40,
+      "coverage": 1.0,
+      "eligible": 40,
+      "excluded": 0,
+      "retries": 0
+    },
+    "mc": {
+      "assigned": 40,
+      "coverage": 1.0,
+      "eligible": 40,
+      "excluded": 0,
+      "retries": 0
+    }
+  },
+  "metrics": {
+    "by_maturity": {
+      "long": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 6,
+        "families": 1,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": null,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": null,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": null,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": null,
+            "right": "original",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": null,
+            "right": "original",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": null,
+            "right": "pure",
+            "right_only": 0,
+            "upper": null
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 6,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 27.714464448297473,
+            "median": 26.487824446568712,
+            "p95": 49.56062905165763,
+            "rmse": 32.185561676935805,
+            "valid": 6
+          },
+          "original": {
+            "assigned": 6,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 6,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 18.44570758637794,
+            "median": 16.37057444656871,
+            "p95": 38.69952905165763,
+            "rmse": 23.589279807499143,
+            "valid": 6
+          },
+          "teacher": {
+            "assigned": 6,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 17.160014448297474,
+            "median": 15.531743175399265,
+            "p95": 36.119179051657625,
+            "rmse": 21.0544485641229,
+            "valid": 6
+          }
+        }
+      },
+      "medium": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 36,
+        "families": 6,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 36,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 14.136903934024303,
+            "median": 5.855682732302013,
+            "p95": 45.28118049829743,
+            "rmse": 23.11844864499413,
+            "valid": 36
+          },
+          "original": {
+            "assigned": 36,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 36,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 12.395300321450406,
+            "median": 4.711455922906021,
+            "p95": 43.11657776727909,
+            "rmse": 20.728944600868246,
+            "valid": 36
+          },
+          "teacher": {
+            "assigned": 36,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 10.186061706715078,
+            "median": 6.082183244996569,
+            "p95": 29.271057099486175,
+            "rmse": 16.675286033132217,
+            "valid": 36
+          }
+        }
+      },
+      "short": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 18,
+        "families": 3,
+        "pairs": [
+          {
+            "difference": -0.05555555555555555,
+            "left": "original",
+            "left_only": 0,
+            "lower": -0.16666666666666666,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": -0.05555555555555555,
+            "left": "pure",
+            "left_only": 0,
+            "lower": -0.16666666666666666,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": -0.05555555555555555,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": -0.16666666666666666,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 18,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 11.281225017777329,
+            "median": 10.071132104923652,
+            "p95": 23.371613914531974,
+            "rmse": 15.279085269268046,
+            "valid": 18
+          },
+          "original": {
+            "assigned": 18,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 18,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 10.858681438291706,
+            "median": 11.355871463588858,
+            "p95": 22.856387089123928,
+            "rmse": 12.922763838627013,
+            "valid": 18
+          },
+          "teacher": {
+            "assigned": 18,
+            "coverage": 1.0,
+            "hit_rate": 0.05555555555555555,
+            "hits": 1,
+            "mae": 9.018150787150876,
+            "median": 7.088328892314691,
+            "p95": 23.250866838368935,
+            "rmse": 12.358787068093509,
+            "valid": 18
+          }
+        }
+      }
+    },
+    "by_method": {
+      "bs": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 20,
+        "families": 10,
+        "pairs": [
+          {
+            "difference": -0.05,
+            "left": "original",
+            "left_only": 0,
+            "lower": -0.15,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": -0.05,
+            "left": "pure",
+            "left_only": 0,
+            "lower": -0.15,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": -0.05,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": -0.15,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 13.848183048448943,
+            "median": 9.615263508362807,
+            "p95": 40.85119147655899,
+            "rmse": 19.53209429698489,
+            "valid": 20
+          },
+          "original": {
+            "assigned": 20,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 10.613443641447425,
+            "median": 7.193594619173325,
+            "p95": 27.644681147485535,
+            "rmse": 14.695302082597816,
+            "valid": 20
+          },
+          "teacher": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.05,
+            "hits": 1,
+            "mae": 7.93699557797416,
+            "median": 5.559647305355009,
+            "p95": 22.774630037197827,
+            "rmse": 10.850769958223298,
+            "valid": 20
+          }
+        }
+      },
+      "crr": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 20,
+        "families": 10,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 13.714706401064293,
+            "median": 9.492309900007916,
+            "p95": 41.26768370002637,
+            "rmse": 19.664066902342093,
+            "valid": 20
+          },
+          "original": {
+            "assigned": 20,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 11.96699008389573,
+            "median": 7.694010796159662,
+            "p95": 42.534328700026364,
+            "rmse": 17.440663510768385,
+            "valid": 20
+          },
+          "teacher": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 10.256215497690361,
+            "median": 6.239866590815653,
+            "p95": 23.329931181002994,
+            "rmse": 12.857025425285773,
+            "valid": 20
+          }
+        }
+      },
+      "mc": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 20,
+        "families": 10,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 16.350979482219348,
+            "median": 9.517028225246184,
+            "p95": 54.782497397137945,
+            "rmse": 26.73449238947841,
+            "valid": 20
+          },
+          "original": {
+            "assigned": 20,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 15.03763242364349,
+            "median": 8.111907639487592,
+            "p95": 43.8482399217578,
+            "rmse": 23.88610667188951,
+            "valid": 20
+          },
+          "teacher": {
+            "assigned": 20,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 13.406040039347646,
+            "median": 7.231040695278518,
+            "p95": 43.671397397137945,
+            "rmse": 22.08908285919279,
+            "valid": 20
+          }
+        }
+      }
+    },
+    "by_moneyness": {
+      "ATM": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 6,
+        "families": 1,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": null,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": null,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": null,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": null,
+            "right": "original",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": null,
+            "right": "original",
+            "right_only": 0,
+            "upper": null
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": null,
+            "right": "pure",
+            "right_only": 0,
+            "upper": null
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 6,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 7.291813879157644,
+            "median": 5.734842990619837,
+            "p95": 14.16174143068929,
+            "rmse": 8.448899977579801,
+            "valid": 6
+          },
+          "original": {
+            "assigned": 6,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 6,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 6.674563879157644,
+            "median": 5.117592990619837,
+            "p95": 13.85311643068929,
+            "rmse": 8.045289012620934,
+            "valid": 6
+          },
+          "teacher": {
+            "assigned": 6,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 4.212213879157643,
+            "median": 3.5467929906198377,
+            "p95": 7.139191430689291,
+            "rmse": 4.6341358100179075,
+            "valid": 6
+          }
+        }
+      },
+      "ITM": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 27,
+        "families": 9,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 27,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 28.039800557575656,
+            "median": 22.653874424168276,
+            "p95": 50.95561882785374,
+            "rmse": 32.550606269072055,
+            "valid": 27
+          },
+          "original": {
+            "assigned": 27,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 27,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 22.10360426127936,
+            "median": 16.660562500000008,
+            "p95": 44.426638168597734,
+            "rmse": 27.596322873823613,
+            "valid": 27
+          },
+          "teacher": {
+            "assigned": 27,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 17.395671393993158,
+            "median": 16.308470603598643,
+            "p95": 38.75173332552608,
+            "rmse": 22.94199671310686,
+            "valid": 27
+          }
+        }
+      },
+      "OTM": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 27,
+        "families": 9,
+        "pairs": [
+          {
+            "difference": -0.037037037037037035,
+            "left": "original",
+            "left_only": 0,
+            "lower": -0.1111111111111111,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": -0.037037037037037035,
+            "left": "pure",
+            "left_only": 0,
+            "lower": -0.1111111111111111,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": -0.037037037037037035,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": -0.1111111111111111,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 27,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 2.8685881594504825,
+            "median": 1.2345,
+            "p95": 12.160212523560347,
+            "rmse": 4.800809143700651,
+            "valid": 27
+          },
+          "original": {
+            "assigned": 27,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 27,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 4.278393505564603,
+            "median": 3.0429876397611064,
+            "p95": 11.38803693517265,
+            "rmse": 5.653890010297016,
+            "valid": 27
+          },
+          "teacher": {
+            "assigned": 27,
+            "coverage": 1.0,
+            "hit_rate": 0.037037037037037035,
+            "hits": 1,
+            "mae": 5.075133755091935,
+            "median": 4.517650182099997,
+            "p95": 11.229652052086536,
+            "rmse": 6.323078880994461,
+            "valid": 27
+          }
+        }
+      }
+    },
+    "by_range": {
+      "held-out": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 12,
+        "families": 2,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 12,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 29.01842999706542,
+            "median": 26.487824446568712,
+            "p95": 67.91993003223007,
+            "rmse": 38.46445634587118,
+            "valid": 12
+          },
+          "original": {
+            "assigned": 12,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 12,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 21.807201566105658,
+            "median": 16.37057444656871,
+            "p95": 58.60776643067905,
+            "rmse": 31.262530971897114,
+            "valid": 12
+          },
+          "teacher": {
+            "assigned": 12,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 21.734765873455324,
+            "median": 15.531743175399265,
+            "p95": 56.80883003223006,
+            "rmse": 28.80367852705477,
+            "valid": 12
+          }
+        }
+      },
+      "in-range": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 48,
+        "families": 8,
+        "pairs": [
+          {
+            "difference": -0.020833333333333332,
+            "left": "original",
+            "left_only": 0,
+            "lower": -0.0625,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": -0.020833333333333332,
+            "left": "pure",
+            "left_only": 0,
+            "lower": -0.0625,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": -0.020833333333333332,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": -0.0625,
+            "right": "teacher",
+            "right_only": 1,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 48,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 11.042837888955555,
+            "median": 5.855682732302013,
+            "p95": 34.562450871582506,
+            "rmse": 15.74805116116379,
+            "valid": 48
+          },
+          "original": {
+            "assigned": 48,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 48,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 10.222393837218021,
+            "median": 7.193594619173325,
+            "p95": 34.76679923515792,
+            "rmse": 14.495218080373963,
+            "valid": 48
+          },
+          "teacher": {
+            "assigned": 48,
+            "coverage": 1.0,
+            "hit_rate": 0.020833333333333332,
+            "hits": 1,
+            "mae": 7.732663162891239,
+            "median": 4.90230348346819,
+            "p95": 23.136277304494975,
+            "rmse": 10.668855667687236,
+            "valid": 48
+          }
+        }
+      }
+    },
+    "by_style": {
+      "american": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 10,
+        "families": 5,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 10,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 11.253795082868988,
+            "median": 5.7152019757590224,
+            "p95": 32.93661153826723,
+            "rmse": 16.856408781453997,
+            "valid": 10
+          },
+          "original": {
+            "assigned": 10,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 10,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 11.281986639794864,
+            "median": 7.099145605117579,
+            "p95": 33.55829653826723,
+            "rmse": 16.415127707751925,
+            "valid": 10
+          },
+          "teacher": {
+            "assigned": 10,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 10.165853276121123,
+            "median": 6.239866590815653,
+            "p95": 23.40807989494593,
+            "rmse": 13.01818982297585,
+            "valid": 10
+          }
+        }
+      },
+      "european": {
+        "common_valid": {
+          "hybrid": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "original": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "teacher": {
+            "assigned": 0,
+            "coverage": null,
+            "hit_rate": null,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          }
+        },
+        "count": 10,
+        "families": 5,
+        "pairs": [
+          {
+            "difference": 0.0,
+            "left": "original",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "teacher",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "pure",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "original",
+            "right_only": 0,
+            "upper": 0.0
+          },
+          {
+            "difference": 0.0,
+            "left": "hybrid",
+            "left_only": 0,
+            "lower": 0.0,
+            "right": "pure",
+            "right_only": 0,
+            "upper": 0.0
+          }
+        ],
+        "systems": {
+          "hybrid": {
+            "assigned": 10,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 16.175617719259595,
+            "median": 14.438597182306335,
+            "p95": 42.26860403723159,
+            "rmse": 22.11814949927078,
+            "valid": 10
+          },
+          "original": {
+            "assigned": 10,
+            "coverage": 0.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": null,
+            "median": null,
+            "p95": null,
+            "rmse": null,
+            "valid": 0
+          },
+          "pure": {
+            "assigned": 10,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 12.651993527996597,
+            "median": 8.17471161596017,
+            "p95": 37.83471403723158,
+            "rmse": 18.40915722486749,
+            "valid": 10
+          },
+          "teacher": {
+            "assigned": 10,
+            "coverage": 1.0,
+            "hit_rate": 0.0,
+            "hits": 0,
+            "mae": 10.346577719259596,
+            "median": 7.913956611721063,
+            "p95": 21.286801964545617,
+            "rmse": 12.693815002033771,
+            "valid": 10
+          }
+        }
+      }
+    },
+    "overall": {
+      "common_valid": {
+        "hybrid": {
+          "assigned": 0,
+          "coverage": null,
+          "hit_rate": null,
+          "hits": 0,
+          "mae": null,
+          "median": null,
+          "p95": null,
+          "rmse": null,
+          "valid": 0
+        },
+        "original": {
+          "assigned": 0,
+          "coverage": null,
+          "hit_rate": null,
+          "hits": 0,
+          "mae": null,
+          "median": null,
+          "p95": null,
+          "rmse": null,
+          "valid": 0
+        },
+        "pure": {
+          "assigned": 0,
+          "coverage": null,
+          "hit_rate": null,
+          "hits": 0,
+          "mae": null,
+          "median": null,
+          "p95": null,
+          "rmse": null,
+          "valid": 0
+        },
+        "teacher": {
+          "assigned": 0,
+          "coverage": null,
+          "hit_rate": null,
+          "hits": 0,
+          "mae": null,
+          "median": null,
+          "p95": null,
+          "rmse": null,
+          "valid": 0
+        }
+      },
+      "count": 60,
+      "families": 10,
+      "pairs": [
+        {
+          "difference": -0.016666666666666666,
+          "left": "original",
+          "left_only": 0,
+          "lower": -0.05,
+          "right": "teacher",
+          "right_only": 1,
+          "upper": 0.0
+        },
+        {
+          "difference": -0.016666666666666666,
+          "left": "pure",
+          "left_only": 0,
+          "lower": -0.05,
+          "right": "teacher",
+          "right_only": 1,
+          "upper": 0.0
+        },
+        {
+          "difference": -0.016666666666666666,
+          "left": "hybrid",
+          "left_only": 0,
+          "lower": -0.05,
+          "right": "teacher",
+          "right_only": 1,
+          "upper": 0.0
+        },
+        {
+          "difference": 0.0,
+          "left": "pure",
+          "left_only": 0,
+          "lower": 0.0,
+          "right": "original",
+          "right_only": 0,
+          "upper": 0.0
+        },
+        {
+          "difference": 0.0,
+          "left": "hybrid",
+          "left_only": 0,
+          "lower": 0.0,
+          "right": "original",
+          "right_only": 0,
+          "upper": 0.0
+        },
+        {
+          "difference": 0.0,
+          "left": "hybrid",
+          "left_only": 0,
+          "lower": 0.0,
+          "right": "pure",
+          "right_only": 0,
+          "upper": 0.0
+        }
+      ],
+      "systems": {
+        "hybrid": {
+          "assigned": 60,
+          "coverage": 1.0,
+          "hit_rate": 0.0,
+          "hits": 0,
+          "mae": 14.637956310577529,
+          "median": 9.615263508362807,
+          "p95": 45.12736551524095,
+          "rmse": 22.232943410542642,
+          "valid": 60
+        },
+        "original": {
+          "assigned": 60,
+          "coverage": 0.0,
+          "hit_rate": 0.0,
+          "hits": 0,
+          "mae": null,
+          "median": null,
+          "p95": null,
+          "rmse": null,
+          "valid": 0
+        },
+        "pure": {
+          "assigned": 60,
+          "coverage": 1.0,
+          "hit_rate": 0.0,
+          "hits": 0,
+          "mae": 12.539355382995547,
+          "median": 7.442753056042406,
+          "p95": 42.224038248144346,
+          "rmse": 19.067203421368472,
+          "valid": 60
+        },
+        "teacher": {
+          "assigned": 60,
+          "coverage": 1.0,
+          "hit_rate": 0.016666666666666666,
+          "hits": 1,
+          "mae": 10.533083705004056,
+          "median": 6.417181250000006,
+          "p95": 28.782200767704605,
+          "rmse": 16.030906535325347,
+          "valid": 60
+        }
+      }
+    },
+    "protocol": {
+      "absolute_tolerance_usd": 0.05,
+      "bootstrap": "paired percentile by scenario family",
+      "confidence": 0.95,
+      "errors": "USD per share",
+      "rates": "fractions",
+      "relative_tolerance": 0.01,
+      "resamples": 5000,
+      "seed": 42
+    }
+  }
+}
