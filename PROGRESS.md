@@ -18,4 +18,5 @@ The project follows eight milestones in order. Each milestone requires its own c
 - Milestone 2 passed. Eight reference tests cover option bounds, parity, expiry, zero volatility, finite trees, early exercise, displayed samples and ten seeded 200,000-path comparisons.
 - Milestone 3 passed. The frozen design contains 714 disjoint scenario families across all profiles. The full test set reserves 120 of 600 questions for unseen volatility ranges. The split hashes, exact displayed inputs and loader boundaries passed five audit tests.
 - Milestone 4 offline checks passed. All 34 tests and 11 isolated stages succeeded, including tiny-model gradient updates, interruption and recovery, adapter reload and cached report reconstruction. The fixture supplies no evidence about real-model accuracy.
-- Pilot verified on 60 cases. Full schedule fixed at 1 epoch(s).
+- The pilot fixed the full training schedule at one epoch for both arms.
+- Milestone 4 passed. The pilot recorded 120 eligible teacher labels, 30 validation questions and 60 held-out questions per system. Both final adapters reproduced their validation probes after reload. The [pilot format audit](docs/METHODS.md#pilot-format-audit) records why the original student had zero valid answers.
