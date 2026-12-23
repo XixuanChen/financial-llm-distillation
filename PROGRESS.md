@@ -16,3 +16,4 @@ The project follows eight milestones in order. Each milestone requires its own c
 - Established an empty project history and a restricted publication manifest. Disposable remote tests passed for incremental pushes, private-file exclusion, worker path restrictions and divergence detection.
 - Milestone 1 passed. The Windows virtual environment passed dependency checks, CUDA matrix multiplication and a real NF4 layer on the RTX 5080 Laptop GPU. The authenticated owner, public repository and branch tip were verified.
 - Milestone 2 passed. Eight reference tests cover option bounds, parity, expiry, zero volatility, finite trees, early exercise, displayed samples and ten seeded 200,000-path comparisons.
+- Milestone 3 passed. The frozen design contains 714 disjoint scenario families across all profiles. The full test set reserves 120 of 600 questions for unseen volatility ranges. The split hashes, exact displayed inputs and loader boundaries passed five audit tests.

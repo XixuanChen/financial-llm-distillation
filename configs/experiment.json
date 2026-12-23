@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "max_new_tokens": 40,
+  "pilot_epochs": 3,
+  "smoke": {"train": 12, "validation": 6, "test": 6},
+  "pilot": {"train": 120, "validation": 30, "test": 60},
+  "full": {"train": 3000, "validation": 450, "test": 600}
+}
