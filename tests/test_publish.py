@@ -43,6 +43,7 @@ class Publication(unittest.TestCase):
                 os.chdir(current)
 
     def test_sensitive(self):
+        p.scan("run.ps1", b"$env:HF_HUB_DISABLE_TELEMETRY = '1'")
         for value in ["hf_" + "x"*32, "C:"+"/"+"Users/"+"example/temp", "a"+"@example.com", "x"*524289]:
             with self.assertRaises(p.Blocked):
                 p.scan("README.md", value.encode())

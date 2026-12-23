@@ -135,7 +135,7 @@ def acquire(role, model, progress=None):
     assert model in (LLAMA, FALLBACK, PRIMARY, SMALL)
     lock = MODELS / (model.split("/")[1] + ".json")
     headers = {}
-    if model == LLAMA:
+    if model == LLAMA and get_token():
         headers = {"Authorization": "Bearer " + get_token()}
     if not lock.exists():
         for attempt in range(3):

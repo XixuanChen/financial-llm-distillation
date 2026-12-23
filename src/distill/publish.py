@@ -13,7 +13,8 @@ from .environment import ROOT, write
 OWNER = "XixuanChen"
 TARGETS = [OWNER + "/" + n for n in ("financial-llm-distillation", "derivatives-llm-distillation")]
 PRIVATE = re.compile(
-    r"(?i)(?:\b(?:gh[pousr]_|github_pat_|hf_|sk-(?:proj-)?|AKIA)[a-z0-9_-]{16,}"
+    r"(?i)(?:\b(?:gh[pousr]_|github_pat_|sk-(?:proj-)?|AKIA)[a-z0-9_-]{16,}"
+    r"|\bhf_[a-z0-9]{16,}"
     r"|(?:api[_-]?key|password|secret|access[_-]?token)\s*[:=]\s*[^\s]{8,}"
     r"|https?://[^/\s]*@|-----BEGIN [A-Z ]*PRIVATE KEY|[a-z]:[\\/](?:users|windows)[\\/]"
     r"|/(?:home|Users)/[^/ ]+/|(?:[a-z0-9.-]+)@(?!(?:users\.noreply\.github\.com))[a-z0-9-]+\.[a-z.]+)"

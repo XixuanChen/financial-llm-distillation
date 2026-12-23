@@ -11,8 +11,7 @@ The project follows eight milestones in order. Each milestone requires its own c
 7. Evaluate the four frozen systems on common held-out questions.
 8. Rebuild and verify the aggregate report and public delivery.
 
-No model results have been measured yet.
-
 ## Verified work
 
-- Established an empty project history and a restricted publication manifest. Disposable remote tests passed for incremental pushes, private-file exclusion, worker path restrictions and divergence detection. Accelerator installation and kernel checks remain pending.
+- Established an empty project history and a restricted publication manifest. Disposable remote tests passed for incremental pushes, private-file exclusion, worker path restrictions and divergence detection.
+- Milestone 1 passed. The Windows virtual environment passed dependency checks, CUDA matrix multiplication and a real NF4 layer on the RTX 5080 Laptop GPU. The authenticated owner, public repository and branch tip were verified.
