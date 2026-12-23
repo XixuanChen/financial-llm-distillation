@@ -1,0 +1,4 @@
+{
+  "source": [".gitignore", "publication.json", "README.md", "PROGRESS.md", "run.ps1", "requirements.txt", "src/distill/__init__.py", "src/distill/pricing.py", "src/distill/benchmark.py", "src/distill/models.py", "src/distill/metrics.py", "src/distill/report.py", "src/distill/publish.py", "src/distill/runner.py", "src/distill/state.py", "src/distill/environment.py", "configs/experiment.json", "tests/test_pricing.py", "tests/test_benchmark.py", "tests/test_models.py", "tests/test_metrics.py", "tests/test_publish.py", "tests/test_runner.py", "docs/METHODS.md", "docs/RUNBOOK.md", "docs/PROTOCOL.md", "docs/EXAMPLES.md", "docs/TRAINING.md"],
+  "summaries": ["PROGRESS.md", "README.md", "reports/pilot.json", "reports/coverage.json", "reports/baseline.json", "reports/pure.json", "reports/hybrid.json", "reports/results.json", "reports/index.html"]
+}
