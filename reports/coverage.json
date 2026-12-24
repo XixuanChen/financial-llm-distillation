@@ -1,0 +1,48 @@
+{
+  "eligible": 3000,
+  "generation": {
+    "assigned": 3000,
+    "latency_ms": 4054.868118166186,
+    "peak_mb": 5962.908203125,
+    "seconds": 12164.604354498559,
+    "throughput": 0.2466171453320287,
+    "tokens": 45002
+  },
+  "methods": {
+    "bs": {
+      "assigned": 1000,
+      "coverage": 1.0,
+      "eligible": 1000,
+      "excluded": 0,
+      "retries": 0
+    },
+    "crr": {
+      "assigned": 1000,
+      "coverage": 1.0,
+      "eligible": 1000,
+      "excluded": 0,
+      "retries": 0
+    },
+    "mc": {
+      "assigned": 1000,
+      "coverage": 1.0,
+      "eligible": 1000,
+      "excluded": 0,
+      "retries": 0
+    }
+  },
+  "settings": {
+    "adapter": null,
+    "budget": 40,
+    "dtype": "bfloat16",
+    "greedy": true,
+    "implementation": "e00ff82a1c3f50350e8aa03ed81984f06d609aadc838aa37ec8e9f85ce6f8b85",
+    "nf4": true,
+    "repair": 0,
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "seed": 42,
+    "system": "teacher",
+    "thinking": false,
+    "tokenizer": "b968826d9c46dd6066d109eabc6255188de91218"
+  }
+}

@@ -20,3 +20,4 @@ The project follows eight milestones in order. Each milestone requires its own c
 - Milestone 4 offline checks passed. All 34 tests and 11 isolated stages succeeded, including tiny-model gradient updates, interruption and recovery, adapter reload and cached report reconstruction. The fixture supplies no evidence about real-model accuracy.
 - The pilot fixed the full training schedule at one epoch for both arms.
 - Milestone 4 passed. The pilot recorded 120 eligible teacher labels, 30 validation questions and 60 held-out questions per system. Both final adapters reproduced their validation probes after reload. The [pilot format audit](docs/METHODS.md#pilot-format-audit) records why the original student had zero valid answers.
+- Full teacher coverage verified. 3000 of 3000 training answers eligible.
