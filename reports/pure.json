@@ -1,0 +1,22 @@
+{
+  "adapter_sha256": "27cc236d15189347deb6553f6c4e7c26f0d028ca9db76b9ac22a38a84f0d1fe5",
+  "base_sha256": "ba08b63e09a961d783a0976b3aa61415adf101c80436cc1cb60fc0dc3878b839",
+  "eligible_sha": "236f9e8e67c99476574df527cf7f7b5557a915cb573f4fe6fceb256c34a2844c",
+  "epochs": 1,
+  "initial_sha256": "32ad89f4ddbb1997ba39ca463c7ef6059563b01d2b70d860611da69d1a96dcc3",
+  "passes": 3000,
+  "peak_mb": 3845.4677734375,
+  "questions": 3000,
+  "seconds": 1792.9868188000983,
+  "steps": 188,
+  "supervised_tokens": 37446,
+  "train_loss": [
+    0.37534673435861865
+  ],
+  "validation": [
+    0.02
+  ],
+  "validation_coverage": [
+    1.0
+  ]
+}

@@ -2,7 +2,7 @@
 
 Can a small model learn to price options by copying a larger model? Does equal supervision from an independent solver help? This controlled study compares a frozen teacher, an unmodified student and two separately trained LoRA adapters on identical contracts.
 
-**Status** · Unmodified student locked. Adapter training is pending.
+**Status** · Pure adapter verified. Held-out scoring is pending.
 
 <!-- measured -->
 ## Technical pilot
