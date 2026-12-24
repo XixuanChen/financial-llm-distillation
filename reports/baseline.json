@@ -1,0 +1,18 @@
+{
+  "peak_mb": 2966.52392578125,
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "settings": {
+    "adapter": null,
+    "budget": 40,
+    "dtype": "bfloat16",
+    "greedy": true,
+    "implementation": "e00ff82a1c3f50350e8aa03ed81984f06d609aadc838aa37ec8e9f85ce6f8b85",
+    "nf4": false,
+    "repair": 0,
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "seed": 42,
+    "system": "original",
+    "thinking": false,
+    "tokenizer": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  }
+}
